@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://wiba5dfvfxg2"]
+
+[ext_resource type="Script" uid="uid://drrl0tp45gocn" path="res://Scripts/location_button_script.gd" id="1_4th64"]
+
+[node name="Location_Button" type="TextureButton" unique_id=1094853901]
+custom_minimum_size = Vector2(20, 20)
+mouse_default_cursor_shape = 2
+script = ExtResource("1_4th64")
+
+[node name="Highlight" type="ColorRect" parent="." unique_id=905256265]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0.39215687)
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

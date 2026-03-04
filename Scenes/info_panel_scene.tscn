@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cxcxsbnpskp72"]
+
+[ext_resource type="Script" uid="uid://4xhxd5brja1i" path="res://Scripts/info_panel_script.gd" id="1_hjm56"]
+
+[node name="Info_Panel" type="Control" unique_id=1608917639]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_hjm56")
+
+[node name="Panel" type="Panel" parent="." unique_id=1352259042]
+custom_minimum_size = Vector2(400, 500)
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 500.0
+
+[node name="Margins" type="MarginContainer" parent="Panel" unique_id=1260106141]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="Data_Container" type="VBoxContainer" parent="Panel/Margins" unique_id=1398545770]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Name" type="Label" parent="Panel/Margins/Data_Container" unique_id=1837377701]
+layout_mode = 2
+text = "Title"
+
+[node name="Description" type="Label" parent="Panel/Margins/Data_Container" unique_id=1910968045]
+layout_mode = 2
+text = "Description"
+
+[node name="Main_Structures" type="VBoxContainer" parent="Panel/Margins/Data_Container" unique_id=175360676]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Extra_Data" type="VBoxContainer" parent="Panel/Margins/Data_Container" unique_id=1351145095]
+layout_mode = 2
+
+[node name="Exit" type="Button" parent="." unique_id=349729130]
+layout_mode = 0
+offset_right = 50.0
+offset_bottom = 31.0
+text = "Close"

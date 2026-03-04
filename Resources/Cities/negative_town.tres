@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://ck8o7gugdu4ru"]
+
+[ext_resource type="Texture2D" uid="uid://dfvxqrp71ea6b" path="res://Assets/Routes/Route_01.png" id="1_oqyo1"]
+[ext_resource type="Script" uid="uid://bfosgllqt6i43" path="res://Resources/structure_data.gd" id="2_fpgno"]
+[ext_resource type="Resource" uid="uid://kh7aqv45nhjv" path="res://Resources/Structures/pokemon_center.tres" id="3_jp0xf"]
+[ext_resource type="Script" uid="uid://b1rwa7uf2r0md" path="res://Resources/location_data.gd" id="4_cocbf"]
+[ext_resource type="Script" uid="uid://cjnm87pf86w8o" path="res://Resources/trainer_data.gd" id="5_qfswm"]
+
+[resource]
+script = ExtResource("4_cocbf")
+title = "Negative Town"
+description = "An unexistant city"
+img_map = ExtResource("1_oqyo1")
+main_structures = Array[ExtResource("2_fpgno")]([ExtResource("3_jp0xf")])
+visible_objects = -1
+hidden_objects = -2
+metadata/_custom_type_script = "uid://b1rwa7uf2r0md"

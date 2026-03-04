@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="LocationData" format=3 uid="uid://702j34cjqcm8"]
+
+[ext_resource type="Script" uid="uid://b1rwa7uf2r0md" path="res://Resources/location_data.gd" id="1_hbo83"]
+[ext_resource type="Texture2D" uid="uid://dfvxqrp71ea6b" path="res://Assets/Routes/Route_01.png" id="1_lsacv"]
+[ext_resource type="Script" uid="uid://bfosgllqt6i43" path="res://Resources/structure_data.gd" id="2_lsacv"]
+[ext_resource type="Script" uid="uid://cjnm87pf86w8o" path="res://Resources/trainer_data.gd" id="3_et7bq"]
+[ext_resource type="Resource" uid="uid://kh7aqv45nhjv" path="res://Resources/Structures/pokemon_center.tres" id="3_w63es"]
+
+[resource]
+script = ExtResource("1_hbo83")
+title = "Route 0"
+description = "Idk is cool i guess?"
+img_map = ExtResource("1_lsacv")
+main_structures = Array[ExtResource("2_lsacv")]([ExtResource("3_w63es")])
+visible_objects = 5
+hidden_objects = 1000
+metadata/_custom_type_script = "uid://b1rwa7uf2r0md"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StructureData" format=3 uid="uid://kh7aqv45nhjv"]
+
+[ext_resource type="Texture2D" uid="uid://derem83pf12sx" path="res://icon.svg" id="1_l74tm"]
+[ext_resource type="Script" uid="uid://bfosgllqt6i43" path="res://Resources/structure_data.gd" id="2_rrtkn"]
+[ext_resource type="Script" uid="uid://cjnm87pf86w8o" path="res://Resources/trainer_data.gd" id="3_mtjop"]
+
+[resource]
+script = ExtResource("2_rrtkn")
+title = "Pokemon Center"
+description = "A place where you can heal your fainted Pokemon"
+icon = ExtResource("1_l74tm")
+metadata/_custom_type_script = "uid://bfosgllqt6i43"

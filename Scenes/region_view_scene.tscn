@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://da4nmk07gmpqf"]
+
+[ext_resource type="Script" uid="uid://de12ri1yotd4f" path="res://Scripts/region_view_script.gd" id="1_lsp60"]
+[ext_resource type="Texture2D" uid="uid://cihlsejhxbnox" path="res://Assets/kanto_frlg.png" id="2_1u3yp"]
+[ext_resource type="PackedScene" uid="uid://wiba5dfvfxg2" path="res://Scenes/location_button_scene.tscn" id="3_8keyc"]
+[ext_resource type="Resource" uid="uid://702j34cjqcm8" path="res://Resources/Routes/route_0.tres" id="4_qdmlb"]
+[ext_resource type="Resource" uid="uid://ck8o7gugdu4ru" path="res://Resources/Cities/negative_town.tres" id="5_8keyc"]
+[ext_resource type="PackedScene" uid="uid://cxcxsbnpskp72" path="res://Scenes/info_panel_scene.tscn" id="5_8p77o"]
+[ext_resource type="PackedScene" uid="uid://cyuqpee2jvatc" path="res://Scenes/location_view_scene.tscn" id="6_1u3yp"]
+
+[node name="Region_View" type="Control" unique_id=1925533791]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lsp60")
+
+[node name="Clip_Container" type="Control" parent="." unique_id=454767613]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Map_Container" type="Control" parent="Clip_Container" unique_id=1614828854]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Map" type="TextureRect" parent="Clip_Container/Map_Container" unique_id=187290308]
+layout_mode = 1
+offset_right = 1080.0
+offset_bottom = 1058.0
+mouse_filter = 2
+texture = ExtResource("2_1u3yp")
+stretch_mode = 5
+
+[node name="Location_Buttons" type="Control" parent="Clip_Container/Map_Container" unique_id=1566456030]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Route_0" parent="Clip_Container/Map_Container/Location_Buttons" unique_id=1094853901 groups=["location_button"] instance=ExtResource("3_8keyc")]
+layout_mode = 1
+offset_left = 157.0
+offset_top = 373.0
+offset_right = 227.0
+offset_bottom = 473.0
+data = ExtResource("4_qdmlb")
+
+[node name="Negative_Town" parent="Clip_Container/Map_Container/Location_Buttons" unique_id=1039699606 groups=["location_button"] instance=ExtResource("3_8keyc")]
+layout_mode = 0
+offset_left = 473.0
+offset_top = 315.0
+offset_right = 638.0
+offset_bottom = 425.0
+data = ExtResource("5_8keyc")
+
+[node name="Info_Panel" parent="." unique_id=853808985 instance=ExtResource("5_8p77o")]
+visible = false
+z_index = 1
+layout_mode = 1
+mouse_filter = 2
+
+[node name="Location_View" parent="." unique_id=378295763 instance=ExtResource("6_1u3yp")]
+visible = false
+layout_mode = 1
+mouse_filter = 2
+
+[connection signal="hidden" from="Location_View" to="." method="_on_location_view_hidden"]
